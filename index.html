@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+
+  <!-- Boxicons -->
+  <link href="https://unpkg.com/boxicons@2.0.9/css/boxicons.min.css" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="./css/styles.css">
+
+  <title>Quick Bite</title>
+</head>
+<body>
+
+
+<!--=============== Header / Navbar ===============-->
+<header class="header">
+  <nav class="navbar navbar-expand-lg py-2 fixed-top" id="navbar">
+    <div class="container d-flex align-items-center justify-content-between">
+      <!-- Logo -->
+      <a href="#" class="navbar-brand d-flex align-items-center">
+        <img src="./images/logo.svg" alt="Logo">
+      </a>
+
+      <!-- Hamburger -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"><i class="bx bx-menu"></i></span>
+      </button>
+
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#app">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Cart, Sign In -->
+<div class="d-flex align-items-center ms-auto">
+  <div class="position-relative me-3">
+    <i class="bx bx-shopping-bag fs-4"></i>
+    <span id="cartCount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+  </div>
+</div>
+
+
+        <!-- Profile Dropdown -->
+        <div class="dropdown">
+          <!-- Profile Button -->
+          <button
+            class="btn btn-primary btn-sm d-flex align-items-center gap-1"
+            type="button"
+            id="profileBtn"
+            data-bs-toggle="dropdown"
+            aria-expanded="false">
+            <i class="bx bx-user"></i>
+            <span id="userRole">Sign In</span>
+          </button>
+
+          <!-- Dropdown Menu (populated dynamically by JS) -->
+          <ul class="dropdown-menu dropdown-menu-end" id="profileMenu" aria-labelledby="profileBtn">
+            <!-- JS will populate this -->
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+  <!--=============== Home Section ===============-->
+  <div class="home py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <div class="d-flex align-items-center mb-3 faster">
+            More than Faster
+          </div>
+          <h1>
+            Get your cuisine <br>
+            delivered right to <br>
+            <span>your door</span>
+          </h1>
+          <p class="mb-3">
+            Food that is delivered at the right time. The trendy food delivery partner. Good food is what we deliver. Your hunger companion.
+          </p>
+          <a href="#shop" class="btn btn-dark">Explore Food</a>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="./images/delivery-guy.svg" alt="" class="img-fluid">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--=============== SignIn Form ===============-->
+<div class="wrapper d-none">
+  <form class="form">
+    <h2 class="mb-3 text-center">SIGN IN</h2>
+    <div class="mb-3">
+      <label for="email" class="form-label">Enter Email:</label>
+      <input type="email" id="email" class="form-control" placeholder="Enter Your Email">
+    </div>
+    <div class="mb-3">
+      <label for="password" class="form-label">Password:</label>
+      <input type="password" id="password" class="form-control" placeholder="Password">
+    </div>
+    <div class="form-check mb-3">
+      <input type="checkbox" id="remember" class="form-check-input">
+      <label for="remember" class="form-check-label">Remember Me</label>
+    </div>
+    <button type="button" class="btn btn-primary w-100 mb-2">Sign In</button>
+    <div class="d-flex flex-column text-center">
+    </div>
+    <div class="close-form"><i class="bx bx-x"></i></div>
+  </form>
+</div>
+
+
+<!--=============== Services Section ===============-->
+<section class="section services py-5" id="services">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12 col-lg-3">
+        <h2>Why we are Best in our Town</h2>
+        <p>Whole grains and low-fat dairy can help to reduce your risk of heart disease by maintaining blood pressure.</p>
+      </div>
+      <div class="col-12 col-md-3">
+        <div class="card text-center p-3">
+          <img src="./images/meat-icon.svg" alt="" class="mx-auto mb-2">
+          <h3>Choose <br>your favorite <br>food</h3>
+        </div>
+      </div>
+      <div class="col-12 col-md-3">
+        <div class="card text-center p-3">
+          <img src="./images/delivery-icon.svg" alt="" class="mx-auto mb-2">
+          <h3>Get delivery <br>at your door <br>step</h3>
+        </div>
+      </div>
+      <div class="col-12 col-md-3">
+        <div class="card text-center p-3">
+          <img src="./images/phone-icon.svg" alt="" class="mx-auto mb-2">
+          <h3>We have <br>400+ Review <br>On our app</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--=============== About Section ===============-->
+<section class="section about py-5" id="about">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6 text-center">
+        <img src="./images/delivery-guy-2.svg" alt="" class="img-fluid">
+      </div>
+      <div class="col-lg-6">
+        <h2>Take a look at the benefits we offer for you</h2>
+        <p>Good service means a friendly, welcoming service. A restaurant owner should not merely strive to avoid bad service.</p>
+        <div class="row row-cols-1 row-cols-md-2 g-3 mt-3">
+          <div class="col">
+            <div class="card text-center p-3">
+              <img src="./images/car-icon.svg" alt="" class="mx-auto mb-2">
+              <h4>Free Home Delivery</h4>
+              <span>For all orders over PKR 1500</span>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card text-center p-3">
+              <img src="./images/dollar-icon.svg" alt="" class="mx-auto mb-2">
+              <h4>Return & Refund</h4>
+              <span>Money Back Guarantee</span>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card text-center p-3">
+              <img src="./images/security-icon.svg" alt="" class="mx-auto mb-2">
+              <h4>Secure Payment</h4>
+              <span>100% Secure Payment</span>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card text-center p-3">
+              <img src="./images/time-icon.svg" alt="" class="mx-auto mb-2">
+              <h4>Quality Support</h4>
+              <span>Always Online 24/7</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!--=============== Shop Section ===============-->
+<section class="section shop py-5" id="shop">
+  <div class="container">
+    <h2 class="mb-4 text-center">Shop</h2>
+
+    <!-- Category Filter Dropdown and Add Product Button (Centered) -->
+    <div class="d-flex justify-content-center align-items-center gap-2 mb-4">
+      <select class="form-select form-select-sm" id="categoryFilter" style="max-width: 200px;">
+        <option value="all">See All Product</option>
+        <option value="Fast Food">Fast Food</option>
+        <option value="Beverages">Beverages</option>
+        <option value="Desserts">Desserts</option>
+        <option value="Coffee">Coffee</option>
+        <option value="Pizza">Pizza</option>
+      </select>
+
+      <!-- Add Product Button (only visible for admin) -->
+            <button
+        id="addProductBtn"
+        class="btn-add-cart btn-sm"
+        title="Add Product"
+        data-bs-toggle="modal"
+        data-bs-target="#addProductModal"
+        style="display: none;">
+        <i class="bx "></i> Add Product
+      </button>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid" id="productsGrid"></div>
+
+  </div>
+</section>
+
+
+
+
+
+<!--=============== Testimonials Section ===============-->
+<section class="section testimonials py-5" id="testimonials">
+  <div class="container">
+    <h2 class="mb-4 text-center">What our Customers are saying</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="card testimonial p-3 h-100">
+          <div class="d-flex align-items-center mb-3">
+            <img src="#" alt="" class="rounded-circle me-3" width="50">
+            <div>
+              <h6 class="mb-0">Areeba</h6>
+            </div>
+          </div>
+          <div class="rating text-warning mb-2">
+            <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+          </div>
+          <p>“Quickbit makes ordering food super easy. The website is fast, the food arrives on time, and everything is well packed. I’ve ordered multiple times and never had an issue.”</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="card testimonial p-3 h-100">
+          <div class="d-flex align-items-center mb-3">
+            <img src="#" alt="" class="rounded-circle me-3" width="50">
+            <div>
+              <h6 class="mb-0">Laiba</h6>
+            </div>
+          </div>
+          <div class="rating text-warning mb-2">
+            <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+          </div>
+          <p>“I like the variety of food options available on Quickbit. Prices are reasonable and delivery is usually quick. Would be even better with more payment options.”</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="card testimonial p-3 h-100">
+          <div class="d-flex align-items-center mb-3">
+            <img src="#" alt="" class="rounded-circle me-3" width="50">
+            <div>
+              <h6 class="mb-0">Ayesha</h6>
+            </div>
+          </div>
+          <div class="rating text-warning mb-2">
+            <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+          </div>
+          <p>“Great experience overall! The food was fresh and exactly as shown on the app. Customer support was helpful when I had a small query.”</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="card testimonial p-3 h-100">
+          <div class="d-flex align-items-center mb-3">
+            <img src="#" alt="" class="rounded-circle me-3" width="50">
+            <div>
+              <h6 class="mb-0">Anaya</h6>
+            </div>
+          </div>
+          <div class="rating text-warning mb-2">
+            <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+          </div>
+          <p>“Quickbit is reliable and convenient, especially on busy days. The food quality has been consistently good.”</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!--=============== App Section ===============-->
+<section class="section app py-5" id="app">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6 text-center">
+        <div class="circle position-relative d-inline-block">
+          <div class="inner-circle position-absolute top-50 start-50 translate-middle rounded-circle bg-primary"></div>
+          <img src="./images/mobile.png" alt="" class="img-fluid position-relative" />
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <h2>Never Feel Hungry! Download Our Mobile App Order Delicious Food</h2>
+        <p>Online ordering has enabled many restaurants to manage their peak business hours very effectively.</p>
+        <div class="d-flex gap-2 flex-wrap mt-3">
+          <img src="./images/app-store.png" alt="App Store" class="img-fluid" style="max-width:140px;" />
+          <img src="./images/google-play.png" alt="Google Play" class="img-fluid" style="max-width:140px;" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--=============== Add Product Modal ===============-->
+<div class="modal fade" id="addProductModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-sm">
+    <div class="modal-content">
+
+      <div class="modal-header py-2">
+        <h6 class="modal-title">Add Product</h6>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form id="addProductForm">
+
+          <!-- Product Name -->
+          <div class="mb-2">
+            <label class="form-label small">Name</label>
+            <input
+              type="text"
+              class="form-control form-control-sm"
+              id="productName"
+              placeholder="Product name"
+              required>
+          </div>
+
+          <!-- Category -->
+          <div class="mb-2">
+            <label class="form-label small">Category</label>
+            <select
+              class="form-select form-select-sm"
+              id="productCategory"
+              required>
+              <option value="">Select</option>
+              <option>Fast Food</option>
+              <option>Beverages</option>
+              <option>Desserts</option>
+              <option>Coffee</option>
+              <option>Pizza</option>
+            </select>
+          </div>
+
+          <!-- Price -->
+          <div class="mb-2">
+            <label class="form-label small">Price (PKR)</label>
+            <input
+              type="number"
+              class="form-control form-control-sm"
+              id="productPrice"
+              placeholder="e.g. 350"
+              required>
+          </div>
+
+          <!-- Image -->
+          <div class="mb-3">
+            <label class="form-label small">Image</label>
+            <input
+              type="file"
+              class="form-control form-control-sm mb-1"
+              id="productImage"
+              accept="image/*">
+
+            <input
+              type="text"
+              class="form-control form-control-sm"
+              id="productImageUrl"
+              placeholder="or image URL">
+          </div>
+
+          <!-- Submit -->
+          <button type="submit" class="btn btn-primary btn-sm w-100">
+            Add Product
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Toast Message -->
+<div id="toastContainer" class="position-fixed top-0 start-50 translate-middle-x mt-3" style="z-index: 1080;">
+  <div id="toastMsg" class="toast align-items-center text-white border-0" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body" id="toastBody"></div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+  </div>
+</div>
+
+<!-- Cart Modal -->
+<div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      
+      <div class="modal-header">
+        <h5 class="modal-title" id="cartModalLabel">Your Cart</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      
+      <div class="modal-body">
+        <ul class="list-group" id="cartItems">
+          <!-- Cart items injected by JS -->
+        </ul>
+        <div class="mt-3 d-flex justify-content-between">
+          <strong>Total:</strong>
+          <span id="cartTotal">PKR 0</span>
+        </div>
+      </div>
+      
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary" id="checkoutBtn">Checkout</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+<!-- Orders Modal (for Admins) -->
+<div class="modal fade" id="ordersModal" tabindex="-1" aria-labelledby="ordersModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="ordersModalLabel">All Orders</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <table class="table table-striped" id="ordersTable">
+  <thead>
+    <tr>
+      <th>Order ID</th>
+      <th>Customer Name</th> 
+      <th>Phone</th>
+      <th>Address</th>
+      <th>Items</th>
+      <th>Total</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody id="ordersTableBody">
+    <!-- Orders will be populated here -->
+  </tbody>
+</table>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- Checkout Details Modal -->
+<div class="modal fade" id="checkoutDetailsModal" tabindex="-1" aria-labelledby="checkoutDetailsModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="checkoutDetailsModalLabel">Enter Your Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="checkoutDetailsForm">
+          <div class="mb-3">
+            <label for="customerName" class="form-label">Customer Name</label>
+            <input type="text" class="form-control" id="customerName" required>
+          </div>
+          <div class="mb-3">
+            <label for="customerPhone" class="form-label">Phone Number</label>
+            <input type="tel" class="form-control" id="customerPhone" required>
+          </div>
+          <div class="mb-3">
+            <label for="customerAddress" class="form-label">Address</label>
+            <textarea class="form-control" id="customerAddress" rows="3" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Confirm Order</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- Swiper JS -->
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<!-- Custom JS -->
+<script src="./js/main.js"></script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

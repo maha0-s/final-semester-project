@@ -1,0 +1,306 @@
+/* ================= Home Section ================= */
+.home .faster {
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+.home .faster .image img {
+  width: 30px;
+}
+
+/* ================= Sign-in overlay ================= */
+.wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.75);
+  z-index: 1050;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrapper .form {
+  max-width: 400px;
+  width: 100%;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.wrapper .close-form {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+.wrapper .form a {
+  color: #ff6b6b;
+  text-decoration: none;
+}
+
+.wrapper .form a:hover {
+  text-decoration: underline;
+}
+
+.wrapper .form .btn-primary {
+  background-color: #ff6b6b;
+  border-color: #ff6b6b;
+}
+
+.wrapper .form .btn-primary:hover {
+  background-color: #e05555;
+  border-color: #e05555;
+}
+
+/* Fix Sign-in button to original color */
+.header .btn-primary[href="#"] {
+  background-color: #f55050;
+  border-color: #f55050;
+}
+.header .btn-primary[href="#"]:hover {
+  background-color: #e05555;
+  border-color: #e05555;
+}
+
+/* ================= Services Section ================= */
+.services .card {
+  border: none;
+  background: #edcec1;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.services .card:hover {
+  transform: translateY(-5px);
+}
+
+/* ================= About Section ================= */
+.about .card {
+  border: none;
+  background: #edcec1;
+  border-radius: 10px;
+}
+
+/* ================= App Section ================= */
+.app {
+  position: relative;
+  padding-bottom: 6rem;
+}
+
+.app .circle {
+  display: inline-block;
+  position: relative;
+  max-width: 300px;
+  width: 100%;
+}
+
+.app .inner-circle {
+  width: 250px;
+  height: 250px;
+}
+
+.app .circle img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ================= SHOP SECTION ================= */
+.shop {
+  background-color: transparent;
+}
+
+/* Filters */
+.shop .filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.shop .btn-filter {
+  background-color: #f55050;
+  color: #fff;
+  border: 1px solid #f55050;
+  padding: 0.45rem 1rem;
+  font-size: 0.9rem;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.shop .btn-filter:hover {
+  background-color: #913737;
+  border-color: #913737;
+}
+
+/* Products Grid */
+.shop .products-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+}
+
+/* Product Card */
+.shop .products-grid .card {
+  height: 100%;
+  padding: 1rem 0.8rem;
+  border-radius: 0.6rem;
+  text-align: center;
+  background-color: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.shop .products-grid .card:hover {
+  transform: translateY(-5px);
+  background-color: #f5d0d0;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+/* Card Image (Real look) */
+.shop .card-img {
+  width: 100%;
+  height: 170px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.shop .card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Card Content */
+.shop .card-body h5 {
+  font-size: 1rem;
+  margin: 0.3rem 0;
+  color: #333;
+}
+
+.shop .price {
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #f55050;
+}
+
+/* Add to Cart */
+.shop .btn-add-cart {
+  background-color: #f55050;
+  color: #fff;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.shop .btn-add-cart:hover {
+  background-color: #b14b4b;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .shop .products-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+@media (max-width: 992px) {
+  .shop .products-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .shop .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 576px) {
+  .shop .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ================= Testimonials ================= */
+.test-wrapper .testimonial {
+  display: none;
+}
+.test-wrapper .testimonial.active {
+  display: block;
+}
+.testimonial {
+  border: none;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+.testimonial:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  background-color: transparent;
+  transition: 1.4s;
+}
+
+/* ================= Global Styles ================= */
+body {
+  background-color: #efd991;
+}
+
+.navbar {
+  background-color: #f54f4f;
+}
+
+.navbar-brand img {
+  height: 60px;
+  width: auto;
+  transform: scale(1.9);
+  transform-origin: left center;
+}
+
+.navbar-nav .nav-link {
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+.navbar-nav .nav-link.active {
+  color: #000 !important;
+  font-weight: bold;
+}
+.navbar-nav .nav-link:hover {
+  color: #000;
+}
+
+#profileBtn {
+  background-color: #efd991;
+  border-color: #efd991;
+}
+#profileBtn:hover {
+  background-color: #efd991;
+  border-color: #efd991;
+}
+
+/* Gap between cart and Sign In button */
+.d-flex.align-items-center .position-relative {
+  margin-right: 30px;
+}
+
+/* Custom button */
+.custom-btn {
+  background-color: #ff6b35;
+  color: #fff;
+  border: none;
+}
+.custom-btn:hover,
+.custom-btn:focus {
+  background-color: #e85a2a;
+  color: #fff;
+}
+.custom-btn:active {
+  background-color: #d94f24;
+}

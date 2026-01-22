@@ -1,0 +1,316 @@
+{
+  "products": [
+    {
+      "id": "728c",
+      "name": "Zinger Burger",
+      "category": "Fast Food",
+      "price": 450,
+      "image": "./images/burger.png"
+    },
+    {
+      "id": "355d",
+      "name": "Beef Burger",
+      "category": "Fast Food",
+      "price": 650,
+      "image": "./images/beef burger.PNG"
+    },
+    {
+      "id": "b711",
+      "name": "Grilled Burger",
+      "category": "Fast Food",
+      "price": 650,
+      "image": "./images/Grilled Burger.PNG"
+    },
+    {
+      "id": "555c",
+      "name": "Smokey Chicken Burger",
+      "category": "Fast Food",
+      "price": 500,
+      "image": "./images/smokey chicken burger.PNG"
+    },
+    {
+      "id": "f007",
+      "name": "Mighty Cheeze Burger",
+      "category": "Fast Food",
+      "price": 750,
+      "image": "./images/mighty cheezy burger.PNG"
+    },
+    {
+      "id": "48d2",
+      "name": "Chicken Wings (10pcs)",
+      "category": "Fast Food",
+      "price": 450,
+      "image": "./images/Chicken Wings.png"
+    },
+    {
+      "id": "edc1",
+      "name": "Chicken Nuggets (5pcs)",
+      "category": "Fast Food",
+      "price": 350,
+      "image": "./images/chicken nuggets.PNG"
+    },
+    {
+      "id": "41e2",
+      "name": "Regular Fries",
+      "category": "Fast Food",
+      "price": 200,
+      "image": "./images/Regular Fries.PNG"
+    },
+    {
+      "id": "0c5b",
+      "name": "Chicken Fajita (M)",
+      "category": "Pizza",
+      "price": 1000,
+      "image": "./images/Chicken Fajita pizza.PNG"
+    },
+    {
+      "id": "5ebb",
+      "name": "Malai Boti (M)",
+      "category": "Pizza",
+      "price": 1050,
+      "image": "./images/Malai boti pizza.PNG"
+    },
+    {
+      "id": "c076",
+      "name": "Afghani Tikka (M)",
+      "category": "Pizza",
+      "price": 900,
+      "image": "./images/Afghani tikka pizza.PNG"
+    },
+    {
+      "id": "aecb",
+      "name": "Mango Ice Cream",
+      "category": "Desserts",
+      "price": 180,
+      "image": "./images/mango ice cream.PNG"
+    },
+    {
+      "id": "ee05",
+      "name": "Vanilla Ice Cream",
+      "category": "Desserts",
+      "price": 180,
+      "image": "./images/classic vanilla.PNG"
+    },
+    {
+      "id": "df3e",
+      "name": "Pista Ice Cream",
+      "category": "Desserts",
+      "price": 180,
+      "image": "./images/pista ice cream.PNG"
+    },
+    {
+      "name": "Quick Bite Special",
+      "category": "Desserts",
+      "price": 400,
+      "image": "./images/Our special.PNG",
+      "id": "84c0"
+    },
+    {
+      "id": "f4ba",
+      "name": "Chocolate Cold Coffee",
+      "category": "Coffee",
+      "price": 400,
+      "image": "./images/chocolate cold coffee.PNG"
+    },
+    {
+      "id": "ffec",
+      "name": "Chocolate Brownies (2pcs)",
+      "category": "Desserts",
+      "price": 250,
+      "image": "./images/Chocolate brownies.PNG"
+    },
+    {
+      "id": "d426",
+      "name": "Latte",
+      "category": "Coffee",
+      "price": 500,
+      "image": "./images/latte.PNG"
+    },
+    {
+      "id": "cb70",
+      "name": "Espresso",
+      "category": "Coffee",
+      "price": 600,
+      "image": "./images/Espresso.PNG"
+    },
+    {
+      "id": "5343",
+      "name": "Americano",
+      "category": "Coffee",
+      "price": 450,
+      "image": "./images/Americano.PNG"
+    },
+    {
+      "id": "f66a",
+      "name": "Flat White",
+      "category": "Coffee",
+      "price": 450,
+      "image": "./images/flat white.PNG"
+    },
+    {
+      "id": "c749",
+      "name": "Dates Shake",
+      "category": "Beverages",
+      "price": 300,
+      "image": "./images/dates shake.PNG"
+    },
+    {
+      "name": "Cinnamon Bun",
+      "category": "Desserts",
+      "price": 250,
+      "image": "./images/Kinna bon.PNG",
+      "id": "94db"
+    },
+    {
+      "id": "e33a",
+      "name": "Coke Tin Pack",
+      "category": "Beverages",
+      "price": 120,
+      "image": "./images/Cola Tin pack.PNG"
+    },
+    {
+      "name": "Coke 1.5L",
+      "category": "Beverages",
+      "price": 190,
+      "image": "./images/1.5l coke.PNG",
+      "id": "7e87"
+    },
+    {
+      "id": "c267",
+      "name": "Coke 350ml",
+      "category": "Beverages",
+      "price": 90,
+      "image": "./images/350 ml coke.PNG"
+    },
+    {
+      "id": "752d",
+      "name": "Banana Shake",
+      "category": "Beverages",
+      "price": 300,
+      "image": "./images/banana shake.PNG"
+    },
+    {
+      "id": "ed3f",
+      "name": "Small Water Bottle",
+      "category": "Beverages",
+      "price": 80,
+      "image": "./images/small water bottle.PNG"
+    },
+    {
+      "id": "2917",
+      "name": "Large Water Bottle",
+      "category": "Beverages",
+      "price": 130,
+      "image": "./images/large water bottle.PNG"
+    },
+    {
+      "id": "e24a",
+      "name": "Mint Margarita",
+      "category": "Beverages",
+      "price": 180,
+      "image": "./images/mint margarita.PNG"
+    },
+    {
+      "id": "d733",
+      "name": "Strawberry Smoothie",
+      "category": "Beverages",
+      "price": 250,
+      "image": "./images/straberry smoothie.PNG"
+    },
+    {
+      "id": "4e0c",
+      "name": "Apple Shake",
+      "category": "Beverages",
+      "price": 200,
+      "image": "./images/apple shake.PNG"
+    },
+    {
+      "id": "bf08",
+      "name": "Cadburry Crunchie",
+      "category": "Desserts",
+      "price": 350,
+      "image": "./images/cadbury crunchie.PNG"
+    },
+    {
+      "id": "a08d",
+      "name": "Chocolate Cake(1pc)",
+      "category": "Desserts",
+      "price": 200,
+      "image": "./images/cake.PNG"
+    },
+    {
+      "id": "6d48",
+      "name": "Cappuccino",
+      "category": "Coffee",
+      "price": 480,
+      "image": "./images/Cappuccino.PNG"
+    }
+  ],
+  "orders": [
+    {
+      "id": "a8f8",
+      "name": "ali",
+      "phone": "0303",
+      "address": "commercial area",
+      "items": [
+        {
+          "name": "Cake",
+          "price": 280,
+          "quantity": 3
+        }
+      ],
+      "total": 840,
+      "timestamp": "2026-01-19T12:40:17.829Z"
+    },
+    {
+      "id": "7b96",
+      "name": "abc",
+      "phone": "9876",
+      "address": "no",
+      "items": [
+        {
+          "name": "Cake",
+          "price": 280,
+          "quantity": 2
+        }
+      ],
+      "total": 560,
+      "timestamp": "2026-01-19T12:44:01.077Z"
+    },
+    {
+      "id": "cd0f",
+      "name": "nothin",
+      "phone": "0932",
+      "address": "xyz",
+      "items": [
+        {
+          "name": "Mighty Cheeze Burger",
+          "price": 750,
+          "quantity": 2
+        }
+      ],
+      "total": 1500,
+      "timestamp": "2026-01-21T08:04:46.137Z"
+    },
+    {
+      "id": "5ed1",
+      "name": "ghj",
+      "phone": "oiuy",
+      "address": "mjil",
+      "items": [
+        {
+          "name": "Smokey Chicken Burger",
+          "price": 500,
+          "quantity": 1
+        },
+        {
+          "name": "Chicken Fajita (M)",
+          "price": 1000,
+          "quantity": 1
+        }
+      ],
+      "total": 1500,
+      "timestamp": "2026-01-21T08:26:53.078Z"
+    }
+  ]
+}
